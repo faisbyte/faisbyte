@@ -51,3 +51,9 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat&logo=opentelemetry&logoColor=white)
+
+<div align="center">
+ 
+ ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=faisbyte&layout=donut&theme=tokyonight&hide_border=true&langs_count=6)
+ 
+</div>

@@ -54,6 +54,6 @@
 
 <div align="center">
  
- ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=faisbyte&layout=donut&theme=tokyonight&hide_border=true&langs_count=6)
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=faisbyte&layout=pie&hide=html)
  
 </div>

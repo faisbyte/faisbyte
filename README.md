@@ -1,5 +1,13 @@
 ![Header](https://capsule-render.vercel.app/api?type=soft&height=300&color=gradient&section=header&reversal=false&text=Faisal+Naveed&textBg=false&fontSize=80&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
+<div align="center">
+  **Computer Science @ The University of Sydney**
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/faisal-naveed-32bb55288/))
+  [![Email](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:faisalnaveed1011@gmail.com)
+  
+</div>
+
 ## Tech I work with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)

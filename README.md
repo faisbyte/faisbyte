@@ -1,6 +1,11 @@
-![Header](https://capsule-render.vercel.app/api?type=soft&height=300&color=gradient&section=header&reversal=false&text=Faisal+Naveed&textBg=false&fontSize=80&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
+<div align="center">
+ 
+  ![Header](https://capsule-render.vercel.app/api?type=soft&height=300&color=gradient&section=header&reversal=false&text=Faisal+Naveed&textBg=false&fontSize=80&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
+  
+</div>
 
 <div align="center">
+ 
   **Computer Science @ The University of Sydney**
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/faisal-naveed-32bb55288/))

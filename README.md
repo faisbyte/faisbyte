@@ -1,6 +1,6 @@
 <div align="center">
  
-  ![Header](https://capsule-render.vercel.app/api?type=soft&height=300&color=0:00c6ff,100:8cff98&section=header&reversal=false&text=Faisal+Naveed&textBg=false&fontColor=ffffff&fontSize=80&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
+  ![Header](https://capsule-render.vercel.app/api?type=waving&height=300&color=0:c2185b,100:4a148c&section=header&reversal=false&text=Faisal+Naveed&textBg=false&fontColor=ffffff&fontSize=90&fontAlign=50&fontAlignY=40&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
   
 </div>
 

@@ -57,3 +57,18 @@
 ![Most used languages](https://github-stats-extended.vercel.app/api/top-langs/?username=faisbyte&layout=pie&hide=html)
  
 </div>
+
+## How I build with AI
+
+<div align="center">
+
+<a href="https://prxmpt.xyz/faisal">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://prxmpt.xyz/badge/faisal.svg?theme=dark">
+    <img alt="prxmpt activity for @faisal (self-reported)" src="https://prxmpt.xyz/badge/faisal.svg">
+  </picture>
+</a>
+
+I use coding agents, mostly Claude Code, as part of how I build. This badge tracks that activity. Click it for the daily breakdown.
+
+</div>
